@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# Compiled class files (in case the program is run from sample-input/output locally)
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
